@@ -126,6 +126,9 @@ An AI engineer builds products on top of existing models: prompting, retrieval, 
 - [Levels.fyi](https://www.levels.fyi/) for company-level pay
 - [U.S. Bureau of Labor Statistics: Software Developers](https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm) for the wider field
 
+- **Who hires:** AI labs, software product companies, consultancies and startups
+- **In-Demand Skills:** Python or TypeScript, API design, RAG, evaluation, deployment
+
 Read several job adverts before choosing what to study. A deployed project you can explain is stronger evidence than a certificate.
 
 ---
