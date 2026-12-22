@@ -13,7 +13,7 @@ A complete index of every document in this repository, organized by directory. U
 | [CONTENT_STANDARDS.md](CONTENT_STANDARDS.md) | Required format and field definitions for each content type |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Contribution guidelines, workflow, and Good First Issue guide |
 | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) | Community standards and expected behavior |
-| [LICENSE](LICENSE) | MIT License |
+| [LICENSE](LICENSE) | MIT + NO CLAUDE |
 
 ---
 

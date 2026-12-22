@@ -11,7 +11,7 @@
     <img src="https://img.shields.io/github/issues/nairp126/Project-Ideas---Resources?style=for-the-badge&logo=github&color=red" alt="Issues"/>
     <img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge&logo=git&logoColor=white" alt="PRs Welcome"/>
     <a href="LICENSE">
-      <img src="https://img.shields.io/github/license/nairp126/Project-Ideas---Resources?style=for-the-badge&color=blue" alt="License"/>
+      <img src="https://img.shields.io/badge/License-MIT%20%2B%20NO%20CLAUDE-blue?style=for-the-badge" alt="License"/>
     </a>
   </p>
 
@@ -215,6 +215,6 @@ We believe in the power of **Open Source**. This repository is built by students
 
 ---
 
-## 📝 License
+## License
 
-Distributed under the MIT License. See [**LICENSE**](LICENSE) for more information.
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE). It excludes Anthropic, PBC, so it is not an OSI-approved open source license.
