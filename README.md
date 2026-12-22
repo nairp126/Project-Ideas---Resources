@@ -98,6 +98,7 @@ Step-by-step guides to mastering different tech roles.
 | [**Cloud Architect**](Roadmaps/Cloud-Architect.md) | Designing scalable cloud systems on AWS. |
 | [**Data Scientist**](Roadmaps/Data-Scientist.md) | Analyzing data, statistics, and insights. |
 | [**Machine Learning Engineer**](Roadmaps/Machine-Learning-Engineer.md) | MLOps, deep learning, and AI systems. |
+| [**AI Engineer**](Roadmaps/AI-Engineer.md) | LLM apps: RAG, agents, evaluation and deployment |
 | [**Cybersecurity Engineer**](Roadmaps/Cybersecurity-Engineer.md) | Protecting systems, pentesting, and security. |
 | [**Mobile App Developer**](Roadmaps/Mobile-App-Developer.md) | Building native apps with React Native. |
 | [**UI/UX Designer**](Roadmaps/UI-UX-Designer.md) | Designing user-centric experiences. |
@@ -162,11 +163,11 @@ Projects organized by programming language.
 
 | Language | Projects |
 | :--- | :--- |
-| [**Python**](Language-Tracks/Python.md) | Beginner to intermediate projects using Python 3.10+ |
-| [**JavaScript**](Language-Tracks/JavaScript.md) | Projects using Node.js 18+ and browser JS |
+| [**Python**](Language-Tracks/Python.md) | Beginner to intermediate projects using Python 3.12+ |
+| [**JavaScript**](Language-Tracks/JavaScript.md) | Projects using Node.js 24+ and browser JS |
 | [**Java**](Language-Tracks/Java.md) | Projects using Java 17+ |
 | [**C++**](Language-Tracks/C++.md) | Projects using C++17 standard |
-| [**Go**](Language-Tracks/Go.md) | Projects using Go 1.21+ |
+| [**Go**](Language-Tracks/Go.md) | Projects using Go 1.26+ |
 
 </details>
 

@@ -13,6 +13,7 @@ Month-by-month learning roadmaps for the most in-demand tech career paths. Each 
 | [Cloud Architect](./Cloud-Architect.md) | Month-by-month roadmap for cloud architecture on AWS |
 | [Data Scientist](./Data-Scientist.md) | Month-by-month roadmap for data science and analytics |
 | [Machine Learning Engineer](./Machine-Learning-Engineer.md) | Month-by-month roadmap for ML engineering and MLOps |
+| [AI Engineer](./AI-Engineer.md) | Month-by-month roadmap for building applications on language models |
 | [Cybersecurity Engineer](./Cybersecurity-Engineer.md) | Month-by-month roadmap for cybersecurity and penetration testing |
 | [Mobile App Developer](./Mobile-App-Developer.md) | Month-by-month roadmap for mobile development with React Native |
 | [UI/UX Designer](./UI-UX-Designer.md) | Month-by-month roadmap for UI/UX design |

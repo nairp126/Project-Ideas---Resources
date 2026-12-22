@@ -591,3 +591,63 @@ LifestyleLogs: id, user_id, date, sleep_hours, exercise_minutes, water_ml, stres
 * `POST /api/lifestyle` - Log daily lifestyle data
 * `GET /api/reports/correlation` - Get symptom vs lifestyle correlation data
 * `GET /api/reports/export` - Export health report as PDF
+
+## 16. 📚 Ask My Notes (RAG Assistant)
+
+**Problem Statement:** Students collect notes, slides and PDFs but cannot find answers in them quickly, and a general chatbot may invent facts that are not in the course.
+
+### Key Features (MVP)
+
+* Upload text and PDF documents
+* Split documents into chunks and store their embeddings
+* Answer questions using only the retrieved passages
+* Show the source passage for every answer
+* Say clearly when the documents do not contain the answer
+* A small test set to measure retrieval accuracy
+
+### Database Schema
+
+```text
+Users: id, name, email, password_hash, created_at
+Documents: id, user_id, title, file_path, uploaded_at
+Chunks: id, document_id, position, content, embedding
+Questions: id, user_id, question, answer, created_at
+Citations: id, question_id, chunk_id, score
+```
+
+### API Endpoints
+
+* `POST /api/documents` - Upload a document
+* `GET /api/documents` - List documents
+* `DELETE /api/documents/:id` - Delete a document and its chunks
+* `POST /api/ask` - Ask a question and get an answer with citations
+* `GET /api/history` - List previous questions
+
+## 17. 💳 LLM Usage and Budget Gateway
+
+**Problem Statement:** Small teams and student clubs share API keys for language models and have no idea who used how much until the bill arrives.
+
+### Key Features (MVP)
+
+* One endpoint that forwards requests to a model provider
+* A separate key for each member, so the real key stays on the server
+* Record tokens and cost for every request
+* A hard monthly spending limit per member
+* A dashboard of usage by member and model
+
+### Database Schema
+
+```text
+Members: id, name, email, monthly_limit, created_at
+ApiKeys: id, member_id, key_hash, revoked_at, created_at
+Requests: id, member_id, model, input_tokens, output_tokens, cost, status, created_at
+ModelPrices: id, model, input_price, output_price, effective_from
+```
+
+### API Endpoints
+
+* `POST /v1/chat` - Forward a chat request if the member is within budget
+* `POST /api/members` - Add a member and set a limit
+* `POST /api/members/:id/keys` - Issue a key
+* `DELETE /api/keys/:id` - Revoke a key
+* `GET /api/usage` - Get usage and cost by member and model

@@ -246,7 +246,7 @@ A great project README can make your repository stand out. Here's a comprehensiv
 ### Prerequisites
 
 ```bash
-# Node.js 16+ required
+# Node.js 24+ required
 node --version
 ```
 

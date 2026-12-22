@@ -112,3 +112,10 @@ Welcome to the Beginner Projects section! These projects are perfect for first-y
 **Description:** Build a command-line note manager where users can create, list, view, search, and delete notes stored as plain `.md` files in a local folder. Each note has a title and body.
 **Tech Stack:** Python (argparse) or JavaScript (Node.js with commander)
 **Bonus Challenge:** Add tagging support, full-text search across all notes, or export all notes to a single PDF using a library like `fpdf` (Python) or `pdfkit` (Node.js).
+
+## 16. AI Study Helper 🤖
+
+**Core Concept:** LLM APIs, Prompting, Structured Output
+**Description:** Paste in your notes and get back a short summary and five quiz questions. Check that the model's reply matches the format you asked for before showing it.
+**Tech Stack:** Python or JavaScript (Node.js), with a model provider's API or a local model via Ollama
+**Bonus Challenge:** Show the cost or token count of each request, or export the questions to your flashcard app.

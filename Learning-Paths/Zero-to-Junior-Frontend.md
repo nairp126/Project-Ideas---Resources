@@ -80,7 +80,7 @@ This path takes you from zero programming knowledge to a portfolio strong enough
 - React Router for client-side navigation
 - Fetching data in React (useEffect + fetch / axios)
 - CSS Modules or Tailwind CSS for styling
-- Vite or Create React App for project setup
+- Vite for project setup
 - TypeScript basics (types, interfaces, generics)
 
 **Projects to Build:**

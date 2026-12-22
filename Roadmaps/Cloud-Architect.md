@@ -342,7 +342,7 @@ Designing for the enterprise at massive scale.
 
 ### 🏆 Certification Milestone
 
-* **AWS Certified Solutions Architect – Professional (SAP-C02)**
+* **AWS Certified Solutions Architect – Professional (SAP-C03)**
 
 ### 📊 Real-World Scenario
 
@@ -377,7 +377,7 @@ Good luck on your journey to the clouds! ☁️
 
 ---
 
-*Last Updated: 2026-03-29*
+*Last Updated: 2026-12-23*
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
@@ -391,7 +391,7 @@ Good luck on your journey to the clouds! ☁️
 * **Principal / Staff Cloud Architect:** $180,000–$280,000+
 * **Top Hiring Companies:** AWS, Google Cloud, Microsoft Azure, Accenture, Deloitte, and any enterprise undergoing cloud migration
 * **In-Demand Skills:** AWS (SAA/SAP certifications), Terraform, Kubernetes, multi-cloud strategy, cost optimization, security architecture, Well-Architected Framework
-* **Job Market Note:** Cloud Architects are among the highest-paid roles in tech. AWS certifications (especially SAP-C02) significantly increase earning potential. The shift to multi-cloud and FinOps is creating new specialization opportunities.
+* **Job Market Note:** Cloud Architects are among the highest-paid roles in tech. AWS certifications (especially SAP-C03) significantly increase earning potential. The shift to multi-cloud and FinOps is creating new specialization opportunities.
 
 ## ⚠️ Common Mistakes
 

@@ -1,6 +1,6 @@
 # JavaScript Snippets
 
-A collection of reusable JavaScript code snippets for common patterns. Copy and adapt these into your projects to avoid rewriting boilerplate. All examples use modern JavaScript (ES2020+, Node.js 18+).
+A collection of reusable JavaScript code snippets for common patterns. Copy and adapt these into your projects to avoid rewriting boilerplate. All examples use modern JavaScript (ES2020+, Node.js 24+).
 
 ## Table of Contents
 

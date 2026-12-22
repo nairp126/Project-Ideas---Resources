@@ -372,7 +372,7 @@ def merge(left, right):
 | Field | Description |
 | :--- | :--- |
 | `title` | `###` heading with the project name |
-| `language_version` | Exact version or runtime requirement (e.g., `Python 3.10+`) |
+| `language_version` | Exact version or runtime requirement (e.g., `Python 3.12+`) |
 | `description` | 2–3 sentence problem description |
 | `key_concepts` | CS or language concepts the project practices |
 | `difficulty` | `Beginner` or `Intermediate` |
@@ -385,7 +385,7 @@ def merge(left, right):
 ## Beginner
 
 ### 1. File Organizer Script
-**Language Version:** Python 3.10+
+**Language Version:** Python 3.12+
 **Difficulty:** Beginner
 **Description:** Build a script that scans a directory and automatically moves files
 into subdirectories based on their extension (e.g., `.jpg` → `Images/`).

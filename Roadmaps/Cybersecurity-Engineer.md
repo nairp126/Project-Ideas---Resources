@@ -87,7 +87,7 @@ The core principles of information security.
 
 ### 🏆 Certification Milestone
 
-* **CompTIA Security+ (SY0-701)** - The industry entry standard.
+* **CompTIA Security+ (V8)** - The industry entry standard. The older V7 (SY0-701) exam in English retires on June 11, 2027.
 
 ### ⚖️ Legal & Ethical Notes
 
@@ -225,7 +225,7 @@ Detecting attacks and stopping them (Blue Team).
 
 ### 🏆 Certification Milestone
 
-* **CompTIA CySA+ (Cybersecurity Analyst).**
+* **CompTIA CySA+ V4 (Cybersecurity Analyst).**
 
 ### ✅ Phase Completion Goals
 
@@ -324,7 +324,7 @@ Stay legal, stay curious, and happy hacking! 🕵️‍♂️
 
 ---
 
-*Last Updated: 2026-03-29*
+*Last Updated: 2026-12-23*
 
 ![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)

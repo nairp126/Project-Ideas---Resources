@@ -174,17 +174,13 @@ Zero-configuration deployment platform optimized for Next.js and frontend framew
 
 Modern web hosting with continuous deployment from Git, serverless functions, and form handling—ideal for static sites and JAMstack applications.
 
-### **[Heroku](https://www.heroku.com/)**
-
-Cloud platform supporting multiple languages with easy deployment via Git and add-ons for databases—great for deploying full-stack applications with free tier.
-
 ### **[GitHub Pages](https://pages.github.com/)**
 
 Free static site hosting directly from GitHub repositories with custom domain support—perfect for portfolios, documentation, and project landing pages.
 
 ### **[Render](https://render.com/)**
 
-Cloud platform with free static sites, web services, and PostgreSQL databases—modern Heroku alternative with better free tier.
+Cloud platform with free static sites, web services, and PostgreSQL databases—with a free tier that suits demos and side projects.
 
 ### **[Railway](https://railway.app/)**
 
@@ -192,7 +188,7 @@ Infrastructure platform with built-in databases, automatic deployments, and simp
 
 ### **[Fly.io](https://fly.io/)**
 
-Platform for running full-stack apps globally with free tier including VMs and databases—great for deploying containerized applications near users.
+Platform for running full-stack apps globally on small VMs, with a limited free allowance—check current pricing before you deploy.
 
 ### **[Cloudflare Pages](https://pages.cloudflare.com/)**
 
@@ -220,7 +216,7 @@ Q&A platform where developers ask and answer programming questions—essential f
 
 ### **[GitHub Education Pack](https://education.github.com/pack)**
 
-Free access to 100+ developer tools including Heroku, DigitalOcean credits, and domain names—must-have for students to access premium services free.
+Free access to 100+ developer tools including DigitalOcean credits, and domain names—must-have for students to access premium services free.
 
 ### **[freeCodeCamp](https://www.freecodecamp.org/)**
 
@@ -469,10 +465,6 @@ Online IDE for web applications with instant full-stack environments—develop A
 ### **[Repl.it](https://replit.com/)**
 
 Collaborative online IDE supporting 50+ programming languages with multiplayer editing—code together in real-time and learn from others.
-
-### **[Glitch](https://glitch.com/)**
-
-Platform for building and remixing full-stack web apps with instant deployment—learn by forking existing projects and seeing live results.
 
 ### **[responsively.app](https://responsively.app/)**
 

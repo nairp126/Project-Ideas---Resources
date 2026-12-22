@@ -1,6 +1,6 @@
 # Go Snippets
 
-A collection of reusable Go code snippets for common patterns. Copy and adapt these into your projects to avoid rewriting boilerplate. All snippets target Go 1.21+.
+A collection of reusable Go code snippets for common patterns. Copy and adapt these into your projects to avoid rewriting boilerplate. All snippets target Go 1.26+.
 
 ## Table of Contents
 

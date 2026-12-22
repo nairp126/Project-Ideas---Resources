@@ -33,11 +33,11 @@ A complete index of every document in this repository, organized by directory. U
 | File | Description |
 | :--- | :--- |
 | [Language-Tracks/README.md](Language-Tracks/README.md) | Overview of language-specific project tracks and links to all language files |
-| [Language-Tracks/Python.md](Language-Tracks/Python.md) | 5+ Python projects (Python 3.10+) spanning beginner to intermediate difficulty |
-| [Language-Tracks/JavaScript.md](Language-Tracks/JavaScript.md) | 5+ JavaScript projects (Node.js 18+) spanning beginner to intermediate difficulty |
+| [Language-Tracks/Python.md](Language-Tracks/Python.md) | 5+ Python projects (Python 3.12+) spanning beginner to intermediate difficulty |
+| [Language-Tracks/JavaScript.md](Language-Tracks/JavaScript.md) | 5+ JavaScript projects (Node.js 24+) spanning beginner to intermediate difficulty |
 | [Language-Tracks/Java.md](Language-Tracks/Java.md) | 5+ Java projects (Java 17+) spanning beginner to intermediate difficulty |
 | [Language-Tracks/C++.md](Language-Tracks/C++.md) | 5+ C++ projects (C++17) spanning beginner to intermediate difficulty |
-| [Language-Tracks/Go.md](Language-Tracks/Go.md) | 5+ Go projects (Go 1.21+) spanning beginner to intermediate difficulty |
+| [Language-Tracks/Go.md](Language-Tracks/Go.md) | 5+ Go projects (Go 1.26+) spanning beginner to intermediate difficulty |
 
 ---
 
@@ -53,6 +53,7 @@ A complete index of every document in this repository, organized by directory. U
 | [Roadmaps/Cloud-Architect.md](Roadmaps/Cloud-Architect.md) | Month-by-month roadmap for cloud architecture on AWS |
 | [Roadmaps/Data-Scientist.md](Roadmaps/Data-Scientist.md) | Month-by-month roadmap for data science and analytics |
 | [Roadmaps/Machine-Learning-Engineer.md](Roadmaps/Machine-Learning-Engineer.md) | Month-by-month roadmap for ML engineering and MLOps |
+| [Roadmaps/AI-Engineer.md](Roadmaps/AI-Engineer.md) | Roadmap for building applications on language models |
 | [Roadmaps/Cybersecurity-Engineer.md](Roadmaps/Cybersecurity-Engineer.md) | Month-by-month roadmap for cybersecurity and penetration testing |
 | [Roadmaps/Mobile-App-Developer.md](Roadmaps/Mobile-App-Developer.md) | Month-by-month roadmap for mobile development with React Native |
 | [Roadmaps/UI-UX-Designer.md](Roadmaps/UI-UX-Designer.md) | Month-by-month roadmap for UI/UX design |

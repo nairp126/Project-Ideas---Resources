@@ -198,7 +198,7 @@ This comprehensive roadmap guides you from zero to a production-ready Full Stack
 
 * **Docker:** Containerizing apps.
 * **CI/CD:** GitHub Actions (Automated testing/deployment).
-* **Cloud:** AWS (EC2, Elastic Beanstalk) or Heroku/Render/Vercel.
+* **Cloud:** AWS (EC2, Elastic Beanstalk) or Render/Vercel.
 
 ### Key Concepts
 
@@ -281,7 +281,7 @@ This comprehensive roadmap guides you from zero to a production-ready Full Stack
 
 ---
 
-*Last Updated: 2026-03-29*
+*Last Updated: 2026-12-23*
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)

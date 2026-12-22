@@ -78,7 +78,7 @@ body:
     attributes:
       label: Recommended Tech Stack (Beginner) / Language & Runtime (Intermediate)
       description: Recommended language(s) or framework(s).
-      placeholder: "e.g., Python, JavaScript / Node.js 18+"
+      placeholder: "e.g., Python, JavaScript / Node.js 24+"
     validations:
       required: false
 
