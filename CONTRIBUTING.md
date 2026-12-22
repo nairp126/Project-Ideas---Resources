@@ -113,7 +113,7 @@ Before you start, read [**CONTENT_STANDARDS.md**](CONTENT_STANDARDS.md) to under
 
 ### 📋 Step-by-Step for Your First Contribution
 
-1. **Find an issue** — Look for issues labeled `good first issue` in the Issues tab.
+1. **Find an issue** — Look for issues labeled `good first issue` in the Issues tab. If there are none, pick a task from the table above and open an issue for it.
 2. **Comment on it** — Say "I'd like to work on this!" so others know it's taken.
 3. **Read the standard** — Check [CONTENT_STANDARDS.md](CONTENT_STANDARDS.md) for the format of the content type you're adding.
 4. **Fork, branch, and write** — Follow the workflow above.

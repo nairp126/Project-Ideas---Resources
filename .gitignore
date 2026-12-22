@@ -2,3 +2,5 @@
 *.ps1
 .kiro/
 .hypothesis/
+__pycache__/
+*.pyc

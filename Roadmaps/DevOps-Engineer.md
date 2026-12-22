@@ -195,7 +195,7 @@ You should strictly avoid installing runtimes (Node, Python) directly on your ho
 ### 📚 Resources
 
 * **Official Docs:** [Kubernetes Basics](https://kubernetes.io/docs/tutorials/kubernetes-basics/)
-* **Courses:** [KubeAcademy by VMware](https://ubeacademy.vmware.com/)
+* **Courses:** [Kubernetes Training](https://kubernetes.io/training/)
 
 ### 🏆 Certifications to Consider
 

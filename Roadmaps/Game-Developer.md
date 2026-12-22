@@ -239,7 +239,7 @@ By the end of Month 11, you have at least one game published on a public platfor
 
 ### Resources
 
-* [Game Dev Careers](https://www.gamedevcareer.com/) - Industry career advice.
+* [Game Developer](https://www.gamedeveloper.com/) - Industry news and career advice.
 * [Ludum Dare](https://ldjam.com/) - Participate in a game jam to build portfolio pieces fast.
 
 ### Milestone

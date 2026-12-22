@@ -184,7 +184,7 @@ You understand logical separation of UI into components and can manage local com
 ### 📖 Learning Resources
 
 * [Tailwind CSS Docs](https://tailwindcss.com/)
-* [React Router Docs](https://reactrouter.com/en/main)
+* [React Router Docs](https://reactrouter.com/)
 
 ### ✅ Success Criteria
 

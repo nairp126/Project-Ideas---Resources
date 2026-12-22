@@ -111,7 +111,7 @@ By the end of Month 4, you can write bare-metal firmware that uses GPIO, timers,
 ### Resources
 
 * [FreeRTOS Documentation](https://www.freertos.org/Documentation/RTOS_book.html) - Free official book.
-* [Mastering the FreeRTOS Real Time Kernel](https://www.freertos.org/Documentation/161204_Mastering_the_FreeRTOS_Real_Time_Kernel-A_Hands-On_Tutorial_Guide.pdf) - Free PDF.
+* [Mastering the FreeRTOS Real Time Kernel](https://github.com/FreeRTOS/FreeRTOS-Kernel-Book) - Free book on GitHub.
 
 ### Milestone
 
